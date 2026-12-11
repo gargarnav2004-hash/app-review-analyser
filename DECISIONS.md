@@ -170,5 +170,28 @@ So severity is a **fixed rule per topic**, not a per-review judgement: autopay =
 
 ---
 
+## CHECKPOINT H — "Analyse any app" (live tab, sign-in, limits, redesign)
+
+**Decisions:**
+- **Review sources:** Google Play, **App Store** and **CSV upload**. Each result shows which source it used.
+- **Topics:** AI suggests 5–8 topics per app with 2–3 sample reviews each, always plus Praise, Other and Unclear. The person edits them in the app or in Excel. **Nothing is sorted until "Approve topics".** There's a "Use standard topics" option too.
+- **Severity:** a slider per topic (1–3, default 1), set by the person. Priority = reviews × severity. Praise, Other and Unclear are never ranked.
+- **Sign-in:** **Google sign-in only** (not Auth0, not email codes or phone OTP). It's asked only when someone clicks to analyse; the Kuku example stays open to everyone.
+- **Limits:** **2 analyses per person per day, 14 per day for the whole app.** Topic suggestions have their own small cap. The line shown near the button: "This is an early version, so each person can analyse 2 apps per day for now."
+- **User list:** a Google Sheet (email, first sign-in, number of analyses, apps analysed), so it survives restarts.
+- **Stack:** stay on Streamlit and redesign it with a custom theme, rather than move to another stack.
+
+**Reason (Arnav's words):**
+
+**Build choices made by Claude (for Arnav to review):**
+- Only "Approve topics" counts toward the 2/14. Fetching, suggestions and cached repeats don't.
+- Topic suggestion cap: 6 per person and 40 for the whole app per day.
+- A "day" resets at midnight India time.
+- If sign-in or the Sheet isn't configured, live analysis is switched off (the Kuku tab still works).
+- Optional `admin_emails` secret: listed emails skip the per-person limit but still count toward the 14.
+- The standard topics also include Praise, so happy reviews don't land in Other.
+
+---
+
 ## What I'd do with more time
 _(Arnav to write. Possible starting points from the build: a fresh blind test set; a second human labeller; per-review severity instead of per-topic; Hindi-locale scraping; tracking topics week by week; deploying the dashboard.)_

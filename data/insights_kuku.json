@@ -1,0 +1,35 @@
+{
+ "insights": [
+  {
+   "finding": "Auto-pay charges are the single biggest source of anger in reviews.",
+   "evidence": "Autopay topic: 326 of 1000 reviews, 32.6%; overall 63% of reviews are 1-2 stars with an average of 2.5.",
+   "action": "Audit the subscription renewal flow and make the auto-renew opt-in clearer, with reminders before each charge and an easy cancel path."
+  },
+  {
+   "finding": "Many users feel the paid model is too expensive and that free content has disappeared.",
+   "evidence": "Unique problems topic: 19 reviews (1.9%) describe content now locked behind payment; Suggestion topic: 25 reviews (2.5%) includes requests to cut the 699 rupee plan price; one reviewer compares it unfavourably to Audible.",
+   "action": "Test a free tier with a set number of episodes or a cheaper plan and track whether low ratings fall."
+  },
+  {
+   "finding": "Users are happy with the drama content, even while rating the apps poorly.",
+   "evidence": "Praise topic: 269 of 1000 reviews, 26.9%, with comments on content quality and bite-sized vertical dramas.",
+   "action": "Protect the content library in pricing and product decisions, and use these praise themes in store listing copy."
+  },
+  {
+   "finding": "Ads and technical bugs, especially audio-only playback, frustrate users.",
+   "evidence": "Ads topic: 57 reviews, 5.7%; Technical topic: 39 reviews, 3.9%, with repeated reports that only audio plays and videos are missing.",
+   "action": "Fix the video playback bug first, then cap ad frequency during playlist and episode playback."
+  },
+  {
+   "finding": "Customer support is slow and unhelpful, and language gaps add to churn.",
+   "evidence": "Customer support topic: 5 reviews (0.5%) but very strongly negative; Language topic: 1 review (0.1%) asking for Marathi content. Note these numbers are small.",
+   "action": "Track support ticket volume and response times separately, and review the Marathi content request against demand before deciding on it."
+  }
+ ],
+ "stats": {
+  "ai_calls": 1,
+  "tokens_in": 1957,
+  "tokens_out": 682
+ },
+ "model": "claude-haiku-5-5"
+}

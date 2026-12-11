@@ -12,3 +12,7 @@ data/classify_failures.log
 
 # Mac clutter
 .DS_Store
+
+# local test sign-in data (never committed)
+data/local_test_usage.json
+.streamlit/secrets.toml
